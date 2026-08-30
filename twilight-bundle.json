@@ -1,7 +1,7 @@
 {
     "name": {
-        "ar": "\u062c\u062f\u064a\u062f",
-        "en": "\u0628\u064a\u0633\u0628\u0633\u064a\u0628\u064a\u0633\u0628\u064a\u0633"
+        "ar": "جديد",
+        "en": "بيسبسيبيسبيس"
     },
     "description": {
         "ar": "",
@@ -10,5 +10,8 @@
     "author_email": "abeer.elsharif91@gmail.com",
     "support_url": "",
     "repository": "https://github.com/abeerelsharif91-ctrl/tw-bysbsybysbys",
-    "components": []
+    "components": [],
+    "features": [
+        "landing-page-templates"
+    ]
 }
