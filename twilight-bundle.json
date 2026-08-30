@@ -11,5 +11,7 @@
     "support_url": "",
     "repository": "https://github.com/abeerelsharif91-ctrl/tw-bysbsybysbys",
     "components": [],
-    "features": []
+    "features": [
+        "landing-page-templates"
+    ]
 }
